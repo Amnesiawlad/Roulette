@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Roulette by Incognita</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="background-video">
+    <video autoplay muted loop id="bg-video">
+      <source src="assets/bg.mp4" type="video/mp4">
+    </video>
+  </div>
+
+  <header>
+    <h1 id="site-title">Roulette by Incognita <img src="assets/gun.gif" alt="gun" class="gun"></h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#roulette">🎯 Рулетка</a></li>
+      <li><a href="#about">📖 Описание</a></li>
+      <li><a href="#contacts">📬 Контакты</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="roulette">
+      <div class="wheel-container">
+        <canvas id="wheel"></canvas>
+        <button id="spin">Крутить!</button>
+        <p id="result"></p>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>О проекте</h2>
+      <p>Этот сайт — мистическая рулетка, созданная для любопытных и отважных.</p>
+    </section>
+
+    <section id="contacts">
+      <h2>Контакты</h2>
+      <ul>
+        <li><a href="https://t.me/yourtelegram">Telegram</a></li>
+        <li><a href="mailto:youremail@example.com">Email</a></li>
+      </ul>
+    </section>
+  </main>
+</body>
+</html>
